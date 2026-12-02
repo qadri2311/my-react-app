@@ -1,0 +1,219 @@
+.app {
+  width: 100vw;
+  height: 100vh;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.card {
+  border: 1px solid hsl(0, 0%, 80%);
+  border-radius: 10px;
+  box-shadow: 5px 5px 5px hsla(0, 0%, 0%, 0.1);
+  padding: 20px;
+  margin: 10px;
+  text-align: center;
+  max-width: 250px;
+  display: inline-block;
+}
+
+.card .card-image {
+  max-width: 60%;
+  height: auto;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.card .card-title {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  color: hsl(0, 0%, 20%);
+}
+
+.card .card-text {
+  font-family: Arial, Helvetica, sans-serif;
+  color: hsl(0, 0%, 40%);
+}
+
+/* .button {
+  background-color: hsl(200, 100%, 50%);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+} */
+
+.student {
+  border: 1px solid hsl(0, 0%, 80%);
+  border-radius: 10px;
+  box-shadow: 5px 5px 5px hsla(0, 0%, 0%, 0.1);
+  padding: 20px;
+  margin: 10px;
+  text-align: center;
+  max-width: 250px;
+  display: inline-block;
+}
+
+.student p {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.to-do-list {
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  margin-top: 100px;
+}
+
+.to-do-list h1 {
+  font-size: 4rem;
+}
+
+.to-do-list button {
+  font-size: 1.7rem;
+  font-weight: bold;
+  padding: 10px 20px;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.5s ease;
+}
+
+.add-button-to-do-list {
+  background-color: hsl(125, 47%, 54%);
+}
+
+.add-button-to-do-list:hover {
+  background-color: hsl(125, 47%, 44%);
+}
+
+.delete-button-to-do-list {
+  background-color: hsl(10, 90%, 50%);
+}
+
+.delete-button-to-do-list:hover {
+  background-color: hsl(10, 90%, 40%);
+}
+
+.move-button-to-do-list {
+  background-color: hsl(207, 90%, 64%);
+}
+
+.move-button-to-do-list:hover {
+  background-color: hsl(207, 90%, 54%);
+}
+
+.to-do-list input[type="text"] {
+  font-size: 1.6rem;
+  padding: 10px;
+  border: 2px solid hsla(0, 0%, 80%, 0.5);
+  border-radius: 5px;
+  color: hsla(0, 0%, 0%, 0.5);
+}
+
+.to-do-list ol {
+  padding: 0px;
+}
+
+.to-do-list li {
+  font-size: 2rem;
+  font-weight: bold;
+  padding: 15px;
+  background-color: hsl(0, 0%, 97%);
+  margin-bottom: 10px;
+  border: 3px solid hsla(0, 0%, 85%, 0.75);
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+}
+
+.to-do-list-text {
+  flex: 1;
+}
+
+.delete-button-to-do-list,
+.move-button-to-do-list {
+  padding: 8px 12px;
+  font-size: 1.4rem;
+  margin-left: 10px;
+}
+
+.component-a {
+  border: 3px solid;
+  padding: 25px;
+}
+
+.sidebar {
+  height: 100%;
+  width: 250px;
+  background-color: #2F4050;
+}
+
+.sidebar-ul {
+  height: auto;
+  padding: 0;
+  width: 100%;
+}
+
+.sidebar-li {
+  width: 100%;
+  height: 60px;
+  list-style-type: none;
+  margin: 0%;
+  display: flex;
+  flex-direction: row;
+  color: white;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.sidebar-li:hover {
+  cursor: pointer;
+  background-color: #293846;
+}
+
+.sidebar-li .sidebar-icon {
+  flex: 30%;
+  display: grid;
+  place-items: center;
+}
+
+.sidebar-li .sidebar-title {
+  flex: 70%;
+}
+
+.sidebar-li#active {
+  background-color: #293846;
+}
+
+.main-container {
+  display: flex;
+  height: 100%;
+  flex-direction: row;
+}
+
+.detail-container{
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  padding: 10px;
+}
+
+.content-container{
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+}
+
+.menu-setting{
+  display: flex;
+}
+
+
+
